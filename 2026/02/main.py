@@ -7,7 +7,7 @@ ELEM_CNT = len(ELEMS)
 START_STATE = 'r'
 
 
-def init_map():
+def init_map() -> dict[tuple[str, str], int]:
     tmp = {}
 
     for idx, x in enumerate(ELEMS):
@@ -23,13 +23,13 @@ def init_map():
     return tmp
 
 
-def calc_route(costs, state):
+def calc_route(costs: dict[tuple[str, str], int], state: str) -> int:
     cost = 0
 
-    ## Task I.
+    # Task I.
     # for r in stdin.read():
 
-    ## Task II.
+    # Task II.
     ln = sorted(stdin.readline(), key=lambda e: OPTIMAL_ORDER.index(e))
 
     for r in ln:
